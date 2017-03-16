@@ -11,3 +11,5 @@ rdoc
 site/_generated
 Gemfile.lock
 gemfiles/*.lock
+config.bat
+node_modules
